@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Mahat\\Basic_predection_model\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33FAE35D-ABA0-4C99-ABB4-AAA29D8D3A57}|Basic_predection_model\\Basic_predection_model.csproj|e:\\mahat\\basic_predection_model\\basic_predection_model\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33FAE35D-ABA0-4C99-ABB4-AAA29D8D3A57}|Basic_predection_model\\Basic_predection_model.csproj|solutionrelative:basic_predection_model\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Mahat\\Basic_predection_model\\Basic_predection_model\\Program.cs",
+              "RelativeDocumentMoniker": "Basic_predection_model\\Program.cs",
+              "ToolTip": "E:\\Mahat\\Basic_predection_model\\Basic_predection_model\\Program.cs",
+              "RelativeToolTip": "Basic_predection_model\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAQwCgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T08:34:30.012Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
